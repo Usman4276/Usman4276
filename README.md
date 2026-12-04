@@ -5,7 +5,7 @@
 
 From designing robust backend architectures to building intuitive user experiences and deploying production-ready applications, I deliver end-to-end solutions that solve real business problems, improve efficiency, and support growth.
 
-**Principal Software Engineer** with **5+ years of experience** across Healthcare, FinTech, and E-commerce, I specialize in building reliable, maintainable, and scalable web applications.
+**Senior Software Engineer** with **5+ years of experience** across Healthcare, FinTech, and E-commerce, I specialize in building reliable, maintainable, and scalable web applications.
 
 ### What I Can Help You Build
 
