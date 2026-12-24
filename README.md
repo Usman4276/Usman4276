@@ -1,5 +1,5 @@
 <!-- Animated header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2f81f7&height=190&section=header&text=Usman%20Mustafa&fontSize=46&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Senior+Software+Enginner%20%7C%20FinTech%20%7C%20HealthCare&descSize=18&descAlignY=58" alt="Usman Mustafa header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2f81f7&height=190&section=header&text=Usman%20Mustafa&fontSize=46&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Senior+Full+Stack+Software+Enginner%20%7C%20FinTech%20%7C%20HealthCare&descSize=18&descAlignY=58" alt="Usman Mustafa header" />
 
 <!-- Typing animation -->
 <div align="center">
@@ -24,7 +24,7 @@
 
 From designing robust backend architectures to building intuitive user experiences and deploying production-ready applications, I deliver end-to-end solutions that solve real business problems, improve efficiency, and support growth.
 
-**Senior Software Engineer** with **5+ years of experience** across Healthcare, FinTech, and E-commerce, I specialize in building reliable, maintainable, and scalable web applications.
+**Senior Full Stack Software Engineer** with **5+ years of experience** across Healthcare, FinTech, and E-commerce, I specialize in building reliable, maintainable, and scalable web applications.
 
 ## 🚀 What I Can Help You Build
 
